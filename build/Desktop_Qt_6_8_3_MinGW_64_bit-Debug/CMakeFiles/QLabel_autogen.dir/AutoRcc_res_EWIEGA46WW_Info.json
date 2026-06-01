@@ -1,0 +1,32 @@
+{
+	"BUILD_DIR" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/QLabel_autogen",
+	"CMAKE_BINARY_DIR" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/Git/QT_Projects/QLabel",
+	"CMAKE_SOURCE_DIR" : "D:/Git/QT_Projects/QLabel",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "MinGW Makefiles",
+	"INCLUDE_DIR" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/QLabel_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/Git/QT_Projects/QLabel/res/gif1.gif",
+		"D:/Git/QT_Projects/QLabel/res/watermelon.png",
+		"D:/Git/QT_Projects/QLabel/res/gif2.gif",
+		"D:/Git/QT_Projects/QLabel/res/apple.png",
+		"D:/Git/QT_Projects/QLabel/res/gif4.gif",
+		"D:/Git/QT_Projects/QLabel/res/strawberry.png",
+		"D:/Git/QT_Projects/QLabel/res/orange.png",
+		"D:/Git/QT_Projects/QLabel/res/gif3.gif"
+	],
+	"LOCK_FILE" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/QLabel_autogen.dir/AutoRcc_res_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "res" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_res.cpp",
+	"RCC_EXECUTABLE" : "D:/QT/6.8.3/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/Git/QT_Projects/QLabel/build/Desktop_Qt_6_8_3_MinGW_64_bit-Debug/CMakeFiles/QLabel_autogen.dir/AutoRcc_res_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/Git/QT_Projects/QLabel/res.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
